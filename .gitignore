@@ -1,0 +1,17 @@
+# SST
+.sst
+.build
+
+# Node
+node_modules
+.env
+.env.local
+
+# Go
+packages/functions/bin/
+
+# React build
+packages/web/dist
+
+# OS
+.DS_Store
